@@ -1,0 +1,11 @@
+﻿  2.cpp
+C:\Users\Lenovo\Desktop\Project2\Project2\2.cpp(406,18): warning C4002: 类函数宏的调用“RGB”参数过多
+C:\Users\Lenovo\Desktop\Project2\Project2\2.cpp(421,18): warning C4002: 类函数宏的调用“RGB”参数过多
+C:\Users\Lenovo\Desktop\Project2\Project2\2.cpp(447,18): warning C4002: 类函数宏的调用“RGB”参数过多
+C:\Users\Lenovo\Desktop\Project2\Project2\2.cpp(465,18): warning C4002: 类函数宏的调用“RGB”参数过多
+C:\Users\Lenovo\Desktop\Project2\Project2\2.cpp(546,22): warning C4002: 类函数宏的调用“RGB”参数过多
+C:\Users\Lenovo\Desktop\Project2\Project2\2.cpp(575,22): warning C4002: 类函数宏的调用“RGB”参数过多
+C:\Users\Lenovo\Desktop\Project2\Project2\2.cpp(701,25): warning C4477: “sprintf_s”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“unsigned __int64”
+C:\Users\Lenovo\Desktop\Project2\Project2\2.cpp(701,25): warning C4477: “sprintf_s”: 格式字符串“%d”需要类型“int”的参数，但可变参数 2 拥有了类型“unsigned __int64”
+C:\Users\Lenovo\Desktop\Project2\Project2\2.cpp(1038,18): warning C4002: 类函数宏的调用“RGB”参数过多
+  Project2.vcxproj -> C:\Users\Lenovo\Desktop\Project2\x64\Debug\Project2.exe
